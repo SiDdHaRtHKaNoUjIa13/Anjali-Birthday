@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#24152f"><title>Its Birthday Bash of My Gurl ❤️ ✨</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Pacifico&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap');
+:root{--bg:#251a40;--ink:#fff8ff;--muted:#e0d3f1;--pink:#efb2ed;--lav:#b8a5ff;--glass:rgba(255,255,255,.1);--stroke:rgba(255,255,255,.2);--shadow:rgba(202,151,255,.2)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:'DM Sans',sans-serif;overflow-x:hidden;transition:background .5s}
+body[data-theme="candy"]{--bg:#fff0f6;--ink:#542b49;--muted:#825c78;--pink:#e75e9f;--lav:#9d7bd5;--glass:rgba(255,255,255,.68);--stroke:rgba(124,57,100,.16);--shadow:rgba(226,95,161,.17)}
+body[data-theme="gingerbread"]{--bg:#382018;--ink:#fff3e5;--muted:#e9cdb9;--pink:#ffb48b;--lav:#e9d39b;--glass:rgba(255,242,224,.1);--stroke:rgba(255,242,224,.2);--shadow:rgba(255,171,120,.2)}
+body[data-theme="ice"]{--bg:#102c43;--ink:#f2fcff;--muted:#c3e0ed;--pink:#91e3f4;--lav:#c4c4ff;--glass:rgba(228,249,255,.1);--stroke:rgba(228,249,255,.2);--shadow:rgba(126,224,255,.2)}
+button,select{font:inherit;color:inherit}button{cursor:pointer}#snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:20}
+.bg-video{position:fixed;inset:0;width:100%;height:100%;object-fit:cover;z-index:-3;opacity:.24;display:none}.video-shade{position:fixed;inset:0;z-index:-2;background:linear-gradient(180deg,rgba(15,8,28,.5),rgba(15,8,28,.78));pointer-events:none}
+body[data-theme="candy"] .video-shade{background:linear-gradient(180deg,rgba(255,230,241,.6),rgba(255,240,246,.82))}
+.aurora{position:fixed;inset:-20%;z-index:-4;pointer-events:none;background:radial-gradient(ellipse at 20% 25%,var(--shadow),transparent 36%),radial-gradient(ellipse at 80% 65%,rgba(138,111,255,.19),transparent 36%);filter:blur(18px);animation:aurora 14s ease-in-out infinite alternate}
+@keyframes aurora{to{transform:translate(5%,4%) scale(1.12);filter:hue-rotate(25deg) blur(24px)}}
+nav{position:fixed;top:0;left:0;right:0;z-index:25;display:flex;align-items:center;justify-content:space-between;padding:13px clamp(15px,5vw,65px);background:rgba(20,10,30,.26);backdrop-filter:blur(16px);border-bottom:1px solid var(--stroke)}
+.logo{font:22px 'Pacifico';color:var(--pink)}.navtools{display:flex;gap:8px;align-items:center}.theme{border:1px solid var(--stroke);background:var(--glass);padding:10px 12px;border-radius:30px}.theme option{color:#222}.iconbtn{border:1px solid var(--stroke);background:var(--glass);border-radius:50%;width:40px;height:40px}
+main{width:min(1050px,calc(100% - 34px));margin:auto}.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:110px 0 65px;position:relative}
+.kicker{text-transform:uppercase;letter-spacing:4px;font-size:11px;color:var(--pink);font-weight:700}h1{font:clamp(48px,9vw,100px)/1.02 'Playfair Display',serif;letter-spacing:-2px;margin:22px 0}h1 em{color:var(--pink);font-weight:500}
+.hero p{max-width:610px;color:var(--muted);line-height:1.8;margin:0 auto;font-size:17px}.pill{display:inline-flex;margin:25px 0;padding:11px 18px;border:1px solid var(--stroke);background:var(--glass);border-radius:50px;color:var(--muted);font-size:13px}
+.primary,.ghost{border:0;border-radius:40px;padding:14px 23px;background:linear-gradient(110deg,var(--pink),var(--lav));color:#321c36;font-weight:700;box-shadow:0 12px 34px var(--shadow);transition:.2s}.primary:hover,.ghost:hover{transform:translateY(-3px)}.ghost{background:var(--glass);border:1px solid var(--stroke);color:var(--ink);box-shadow:none}
+.hero-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}.float-heart{position:absolute;font-size:26px;animation:float 5s ease-in-out infinite;opacity:.8}.h1{left:10%;top:25%}.h2{right:12%;top:33%;animation-delay:-2s}.h3{left:18%;bottom:20%;animation-delay:-3s}@keyframes float{50%{transform:translateY(-22px) rotate(12deg)}}
+.scroll{position:absolute;bottom:22px;color:var(--muted);font-size:10px;letter-spacing:3px}section{padding:76px 0;scroll-margin-top:80px}.heading{text-align:center;margin-bottom:34px}.heading .kicker{font-size:10px}.heading h2{font:clamp(34px,5vw,55px) 'Playfair Display';margin:12px 0}.heading p{color:var(--muted);line-height:1.7}
+.panel{background:var(--glass);border:1px solid var(--stroke);border-radius:26px;backdrop-filter:blur(17px);box-shadow:0 22px 60px rgba(0,0,0,.1)}
+.countdown{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:24px}.timebox{min-width:74px;padding:13px 10px;border-radius:17px;background:var(--glass);border:1px solid var(--stroke)}.timebox b{display:block;font:28px 'Playfair Display'}.timebox small{font-size:10px;color:var(--muted);letter-spacing:1px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{padding:25px;min-height:190px;transition:transform .25s}.card:hover{transform:translateY(-6px)}.card span{font-size:32px}.card h3{font:22px 'Playfair Display';margin:13px 0 8px}.card p{color:var(--muted);font-size:14px;line-height:1.7;margin:0}
+.letter{max-width:760px;margin:auto;padding:clamp(25px,5vw,55px);text-align:center}.letter .envelope{font-size:43px}.letter blockquote{font:clamp(20px,3vw,29px)/1.55 'Playfair Display';margin:18px 0}.letter small{color:var(--muted)}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.photo{aspect-ratio:4/5;border-radius:19px;border:1px dashed var(--stroke);background:var(--glass);display:grid;place-items:center;overflow:hidden;position:relative;color:var(--muted);text-align:center;padding:12px}.photo img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}.photo span{font-size:30px;display:block}.photo label{font-size:12px;z-index:1;cursor:pointer}.photo input{display:none}
+.video-tools{max-width:700px;margin:18px auto 0;padding:20px;text-align:center}.video-tools p{font-size:13px;color:var(--muted);line-height:1.6}.upload{display:inline-block;border:1px solid var(--stroke);background:var(--glass);border-radius:30px;padding:10px 15px;font-size:13px;cursor:pointer}.upload input{display:none}
+/* Birthday cake: CSS candle flames, knife movement and split-cake animation */
+.cake-area{max-width:700px;margin:auto;padding:35px 20px;text-align:center;overflow:hidden}.cake-scene{position:relative;min-height:245px;display:flex;justify-content:center;align-items:center;margin:12px auto 16px;perspective:700px}
+.cake-art{position:relative;width:230px;height:150px;z-index:2;transition:transform .7s ease}.cake-top{position:absolute;left:10px;right:10px;top:18px;height:54px;border-radius:50%;background:linear-gradient(180deg,#ffe5f1,#f6a8cc);border:4px solid #fff0f7;box-shadow:inset 0 -7px 0 rgba(180,80,130,.12)}
+.cake-body{position:absolute;left:10px;right:10px;top:44px;height:85px;border-radius:0 0 24px 24px;background:linear-gradient(90deg,#b96a9e,#f5b5d2 48%,#b96a9e);border:4px solid #ffeaf4;border-top:0}
+.cake-icing{position:absolute;left:10px;right:10px;top:57px;height:20px;background:radial-gradient(ellipse at 12px 0,#fff0f7 0 13px,transparent 14px) 0 0/35px 25px repeat-x;z-index:3}
+.cake-sprinkles{position:absolute;top:34px;left:40px;right:40px;z-index:4;font-size:15px;letter-spacing:7px}
+.candle-row{position:absolute;top:0;left:50%;transform:translateX(-50%);display:flex;gap:25px;z-index:5}.candle{width:10px;height:42px;border-radius:4px;background:repeating-linear-gradient(45deg,#fff 0 5px,#ff83b8 5px 10px);position:relative;box-shadow:0 0 5px rgba(255,255,255,.3)}
+.flame{position:absolute;top:-21px;left:50%;width:13px;height:20px;transform:translateX(-50%);border-radius:50% 50% 45% 45%;background:radial-gradient(ellipse at 50% 70%,#fff 0 15%,#ffe68a 35%,#ff9b35 70%,transparent 75%);filter:drop-shadow(0 0 8px #ffb347);animation:flicker .16s infinite alternate;transform-origin:bottom center}
+@keyframes flicker{0%{transform:translateX(-50%) rotate(-5deg) scale(.92)}100%{transform:translateX(-50%) rotate(5deg) scale(1.12)}}
+.knife{position:absolute;top:12px;right:calc(50% - 155px);font-size:52px;opacity:0;z-index:8;pointer-events:none;transform:rotate(-35deg)}
+.cake-area.cutting .knife{animation:knifeCut 1.35s ease-in-out forwards}
+@keyframes knifeCut{0%{opacity:0;transform:rotate(-35deg) translateY(-35px)}18%{opacity:1}58%{transform:rotate(12deg) translate(-52px,112px)}78%{opacity:1;transform:rotate(12deg) translate(-52px,112px)}100%{opacity:0;transform:rotate(30deg) translate(-75px,145px)}}
+.cake-area.cut .cake-left{transform:translateX(-16px) rotate(-6deg)}.cake-area.cut .cake-right{transform:translateX(16px) rotate(6deg)}
+.cake-area.cut .flame{opacity:0;transform:translateX(-50%) scale(.1);transition:opacity .25s}
+.cake-hint{color:var(--muted);font-size:14px;line-height:1.7;min-height:25px}.cake-controls{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:18px}
+.cut-message{display:none;margin:20px auto 0;max-width:470px;line-height:1.8;color:var(--muted);animation:appear .8s ease both}.cut-message.show{display:block}@keyframes appear{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}
+.final{padding:65px 25px;text-align:center;margin:35px 0 70px;overflow:hidden}.final h2{font:clamp(42px,7vw,75px) 'Playfair Display';margin:13px 0}.final p{max-width:560px;color:var(--muted);line-height:1.8;margin:0 auto 24px}
+footer{text-align:center;border-top:1px solid var(--stroke);padding:24px;color:var(--muted);font-size:12px}.confetti{position:fixed;top:-25px;z-index:30;pointer-events:none;animation:fall linear forwards}@keyframes fall{to{transform:translateY(110vh) rotate(720deg);opacity:.1}}
+@media(max-width:700px){.cards{grid-template-columns:1fr}.gallery{grid-template-columns:repeat(2,1fr)}nav{padding:10px 13px}.logo{font-size:17px}.theme{max-width:125px;font-size:12px}.hero p{font-size:15px}section{padding:55px 0}.float-heart{font-size:20px}.cake-art{transform:scale(.85)}.knife{right:calc(50% - 130px)}}
+</style>
+</head>
+<body data-theme="lavender">
+<video class="bg-video" id="bgVideo" autoplay muted loop playsinline></video><div class="video-shade"></div><div class="aurora"></div><canvas id="snow"></canvas>
+<nav><div class="logo">for you, always ✿</div><div class="navtools">
+<select class="theme" id="theme" aria-label="Choose birthday theme"><option value="lavender">💜 Lavender dream</option><option value="candy">🍬 Candy pink</option><option value="gingerbread">🍪 Gingerbread</option><option value="ice">❄️ Winter wonder</option></select>
+<button class="iconbtn" id="snowToggle" title="Toggle snowfall">❄</button></div></nav>
+<main>
+<header class="hero" id="home"><span class="float-heart h1">💗</span><span class="float-heart h2">✨</span><span class="float-heart h3">❄️</span><div>
+<div class="kicker">a little birthday wonderland</div><h1>Its my Anjali's <em>Birthday.</em></h1>
+<p>A magical world for my little princess Anjali ❤️.</p>
+<div class="pill">🎂 &nbsp; 19<sup>th </sup> December &nbsp; · &nbsp; your special day and mine too🥰</div>
+<div class="hero-actions"><button class="primary" onclick="document.querySelector('#wishes').scrollIntoView({behavior:'smooth'})">Enter the wonderland ✨</button><button class="ghost" onclick="document.querySelector('#videoSection').scrollIntoView({behavior:'smooth'})">See the video 🎬</button></div>
+<div class="countdown"><div class="timebox"><b id="days">--</b><small>DAYS</small></div><div class="timebox"><b id="hours">--</b><small>HOURS</small></div><div class="timebox"><b id="mins">--</b><small>MINUTES</small></div><div class="timebox"><b id="secs">--</b><small>SECONDS</small></div></div>
+</div><div class="scroll">SCROLL FOR YOUR SURPRISE ↓</div></header>
+
+<section id="wishes"><div class="heading"><div class="kicker">chapter one · little reasons</div><h2>You're made of magic</h2><p>A few tiny reminders of how lovely you are.</p></div><div class="cards">
+<article class="card panel"><span>🌹</span><h3>Your pure heart</h3><p>Iss dil me tumhare aane ka reason hi ye hai ki tumhara dil bohot saaf hai, usse hamesha aise hi rakhna 😊😊.</p></article>
+<article class="card panel"><span>🌟</span><h3>Your sparkle</h3><p>Tumhare chehre pe jo noor hai ayeee hayeeeeee...Always keep it the same and be happy and stay healthy 🥰🥰.</p></article>
+<article class="card panel"><span>🧸</span><h3>Your lovely chaos</h3><p>Your laugh, your nok jhok ,your little habits — all the things that make you mine and mine forever 😭😭❤️.</p></article></div></section>
+
+<section><div class="heading"><div class="kicker">chapter two · a note for you</div><h2>A little letter</h2></div><div class="letter panel"><div class="envelope">💌</div><blockquote>“Arz kiya hai.. 😛 Jab tum gussa hoti ho to acid si lagti ho,par jab hasti ho toh glucose si meethi bhi lagti ho... Mere life ki tum hi catalyst lagti ho 😋😋. <br> Mere dil me tumhara aana kuch iss tarah hai jaise chashni ka rasgulle me aana..😘 <br> <br>Aaj tumhara birthday hai 21 years ke ho gaye ho bas aise hi haste khelte rehna puri life aur dusaro ke saath khudke health aur growth per bhi dhyan dena.<br> Meri har subha tumhare aawaz ke saath hoti hai aur neend bhi tumhari aawaz sunkar hi aati hai 🌹.<br> "Tumse behter tumse pyaara yaaara koi nahi"😘🥰 <br> Tum flowers nahi pura ka pura garden deserve karti ho, aur mai tumhare uss garden ka care taker banke rahuunga 🥰😊. Dher saara pyaar to my Rasmalai, to my cutie patoodie.😋❤️<br><br><br> ~ Joru ka Gulam (Siddharth)😛 ”</blockquote><small>With all my affection, always ♡</small></div></section>
+
+<section id="videoSection"><div class="heading"><div class="kicker">chapter three · moving memories</div><h2>Your little movie</h2><p>Ek gaane ki line hai jo tumko dedicate karna chahunga . Khaas editing to nahi aati muje tumhari tarah lekin jis video me tum ho usse edit karne ki bhi kya zarurat hai 😋😋.</p></div>
+<div class="video-tools panel"><label class="upload">🎞Birthday 🎂<input type="file" id="videoUpload" accept="video/mp4,video/webm,video/ogg"></label><p>I hope that you will like this my little muffin ❤️.</p>
+<video id="memoryVideo" controls playsinline
+       style="display:block;width:100%;max-height:340px;border-radius:16px;margin-top:15px;background:#090611">
+    <source src="Birthday Babu.mp4" type="video/mp4">
+    Your browser does not support video playback.
+</video>
+
+<section>
+    <div class="heading">
+        <div class="kicker">chapter four · Lucky to have you</div>
+        <h2>Little moments, forever</h2>
+        <p>AI hai but tum mere pass ho wohi bohot hai mera cutu 😘❤️.</p>
+    </div>
+
+    <div class="gallery">
+
+        <div class="photo">
+            <img src="One.jpeg" alt="Our first memory">
+        </div>
+
+        <div class="photo">
+            <img src="Two.jpeg" alt="Favourite photo">
+        </div>
+
+        <div class="photo">
+            <img src="Four.jpeg" alt="Silly selfie">
+        </div>
+
+    </div>
+</section>
+
+<section><div class="heading"><div class="kicker">chapter five · make a wish</div><h2>Time to cut your cake 🎂</h2><p>Your candles are glowing. Make a wish, then cut your birthday cake. 💗</p></div>
+<div class="cake-area panel" id="cakeArea"><div class="cake-scene">
+<div class="cake-art" id="cakeArt"><div class="cake-top"></div><div class="cake-body"></div><div class="cake-icing"></div><div class="cake-sprinkles">✦ · ✧ · ✦</div></div>
+<div class="candle-row" id="candleRow"><div class="candle"><span class="flame"></span></div><div class="candle"><span class="flame"></span></div><div class="candle"><span class="flame"></span></div></div>
+<div class="knife" id="knife">🔪</div></div>
+<div class="cake-hint" id="cakeHint">Happy Birthday my Anjali ! ✨</div>
+<div class="cake-controls"><button class="primary" id="cutCake">🔪 Cut the Cake</button></div>
+<div class="cut-message" id="cutMessage"><h3>🎉 Happy Birthday, my favourite person! 💗</h3><p>Your cake is ready! I wish your life is always filled with happiness, love, sweet surprises and beautiful memories. You deserve all the magic in the world. ❤️</p><div style="font-size:35px">🍰 💗 🎀</div></div>
+</div></section>
+
+<div class="final panel"><div class="kicker">one last surprise</div><div style="font-size:34px">🎁</div><h2>Happy Birthday,<br><em style="color:var(--pink)">My beautiful girl😘.</em></h2>
+<p>May your year be full of warm hugs, unexpected adventures, belly laughs, peaceful days, and every little thing your heart has been wishing for.</p><button class="primary" id="celebrate">Make it snow with love ❄️</button></div>
+</main><footer>Made with ♡ and a little winter magic · 19.12.2026</footer>
+
+<script>
+const $=id=>document.getElementById(id);
+$('theme').addEventListener('change',e=>document.body.dataset.theme=e.target.value);
+
+// Snowfall animation and toggle
+const canvas=$('snow'),ctx=canvas.getContext('2d');let flakes=[],snowOn=true,w,h;
+function resize(){w=innerWidth;h=innerHeight;canvas.width=w*devicePixelRatio;canvas.height=h*devicePixelRatio;ctx.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0);flakes=Array.from({length:Math.min(150,Math.floor(w/7))},()=>({x:Math.random()*w,y:Math.random()*h,r:1+Math.random()*3,v:.5+Math.random()*1.5,dr:(Math.random()-.5)*.7,a:.35+Math.random()*.6}))}
+function snow(){ctx.clearRect(0,0,w,h);if(snowOn)for(const f of flakes){ctx.beginPath();ctx.fillStyle=`rgba(255,255,255,${f.a})`;ctx.arc(f.x,f.y,f.r,0,Math.PI*2);ctx.fill();f.y+=f.v;f.x+=f.dr+Math.sin(f.y/35)*.25;if(f.y>h+5){f.y=-5;f.x=Math.random()*w}if(f.x>w+5)f.x=-5;if(f.x< -5)f.x=w+5}requestAnimationFrame(snow)}
+addEventListener('resize',resize);resize();snow();$('snowToggle').onclick=()=>{snowOn=!snowOn;$('snowToggle').style.opacity=snowOn?'1':'.45'};
+
+// Countdown to the birthday
+function tick(){const target=new Date('2026-12-19T00:00:00');let ms=Math.max(0,target-new Date());$('days').textContent=Math.floor(ms/86400000);$('hours').textContent=Math.floor(ms%86400000/3600000);$('mins').textContent=Math.floor(ms%3600000/60000);$('secs').textContent=Math.floor(ms%60000/1000)}
+tick();setInterval(tick,1000);
+
+// User-selected local video
+let currentVideoUrl;
+$('videoUpload').addEventListener('change',e=>{const file=e.target.files[0];if(!file)return;if(currentVideoUrl)URL.revokeObjectURL(currentVideoUrl);currentVideoUrl=URL.createObjectURL(file);$('memoryVideo').src=currentVideoUrl;$('memoryVideo').style.display='block';$('bgVideo').src=currentVideoUrl;$('bgVideo').style.display='block';$('memoryVideo').load();$('bgVideo').load();$('bgVideo').play().catch(()=>{});$('memoryVideo').play().catch(()=>{})});
+
+// User-selected photos
+document.querySelectorAll('.photo input').forEach(input=>input.addEventListener('change',e=>{const file=e.target.files[0];if(!file)return;const url=URL.createObjectURL(file),frame=input.closest('.photo');let img=frame.querySelector('img');if(!img){img=document.createElement('img');frame.appendChild(img)}img.src=url;frame.querySelector('label').style.opacity='0';frame.title='Photo added'}));
+
+// Confetti celebration
+function burst(n=80){const bits=['✦','♡','❄','✧','🌸','💗'];for(let i=0;i<n;i++){const el=document.createElement('span');el.className='confetti';el.textContent=bits[Math.floor(Math.random()*bits.length)];el.style.left=Math.random()*100+'vw';el.style.fontSize=(12+Math.random()*19)+'px';el.style.color=['#ff9fc7','#c8a8ff','#fff','#ffd98a'][i%4];el.style.animationDuration=(2.4+Math.random()*2)+'s';document.body.appendChild(el);setTimeout(()=>el.remove(),4800)}}
+
+// Cake cutting button: no microphone, camera or blow detection is used.
+// Candles keep flickering until the user chooses to cut the cake.
+let cakeAlreadyCut=false;
+$('cutCake').addEventListener('click',()=>{if(cakeAlreadyCut)return;cakeAlreadyCut=true;const area=$('cakeArea'),button=$('cutCake');area.classList.add('cutting');$('cakeHint').textContent='A little birthday magic... cutting your cake! 🍰';button.disabled=true;button.textContent='Cutting your cake...';button.style.opacity='.65';
+setTimeout(()=>{area.classList.remove('cutting');area.classList.add('cut');$('candleRow').style.opacity='0';$('cakeHint').textContent='Your cake is cut! Save the biggest slice for yourself. 💗';$('cutMessage').classList.add('show');button.textContent='💗 Cake successfully cut!';burst(110)},1450)});
+
+$('celebrate').addEventListener('click',()=>{burst(110);$('celebrate').textContent='You are loved beyond words! 💖'});
+</script>
+</body>
+</html>
